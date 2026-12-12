@@ -74,6 +74,10 @@
 }
 
 @media (max-width: 860px) {
+  .header {
+    position: static;
+  }
+
   .bar {
     flex-wrap: wrap;
   }
