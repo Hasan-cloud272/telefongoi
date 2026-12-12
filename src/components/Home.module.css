@@ -1,0 +1,303 @@
+.hero {
+  min-height: calc(100svh - 64px);
+  display: grid;
+  align-items: center;
+  padding: 28px 16px 48px;
+}
+
+.heroInner {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 32px;
+}
+
+.word {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(2.6rem, 8vw, 5.2rem);
+  font-weight: 750;
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+}
+
+.title {
+  margin: 16px 0 0;
+  max-width: 18ch;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  margin: 16px 0 0;
+  max-width: 28ch;
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 650;
+}
+
+.text {
+  max-width: 46ch;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.primary,
+.secondary {
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.primary {
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+}
+
+.primary:hover {
+  background: #0c5c50;
+}
+
+.secondary {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.secondary:hover {
+  border-color: var(--accent);
+}
+
+.card,
+.place {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card {
+  align-self: end;
+  padding: 24px;
+}
+
+.eyebrow,
+.placeLabel {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.model {
+  margin: 12px 0 0;
+  font-size: 1.5rem;
+  letter-spacing: -0.03em;
+}
+
+.memory {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.price {
+  margin: 20px 0 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.35rem;
+  font-weight: 750;
+}
+
+.note {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.section {
+  scroll-margin-top: 120px;
+  padding: 28px 16px 8px;
+}
+
+.sectionInner,
+.narrow,
+.contact {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.narrow {
+  width: min(760px, 100%);
+}
+
+.section h2,
+.contact h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  letter-spacing: -0.03em;
+}
+
+.sectionLead {
+  max-width: 46ch;
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.steps {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.steps span {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 750;
+}
+
+.steps h3 {
+  margin: 12px 0 0;
+  font-size: 1.1rem;
+}
+
+.steps p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.questions {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.question {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.question summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.question p {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.contact {
+  display: grid;
+  gap: 20px;
+  padding-bottom: 28px;
+}
+
+.facts {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+
+.facts div {
+  display: grid;
+  gap: 2px;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.facts dd {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.facts a,
+.placePhone {
+  color: var(--accent);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.facts a:hover,
+.placePhone:hover {
+  text-decoration: underline;
+}
+
+.place {
+  padding: 28px 24px;
+  background: var(--accent-soft);
+}
+
+.placeAddress {
+  margin: 8px 0 12px;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  font-weight: 750;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.place p:last-of-type {
+  margin: 0 0 16px;
+  max-width: 36ch;
+}
+
+.placePhone {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 800px) {
+  .heroInner {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 48px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+  }
+}
+
+@media (min-width: 720px) {
+  .hero,
+  .section {
+    padding-inline: 24px;
+  }
+}

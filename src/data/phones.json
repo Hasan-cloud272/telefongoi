@@ -1,0 +1,1865 @@
+[
+  {
+    "brand": "Apple",
+    "models": [
+      {
+        "id": "iphone-18-pro",
+        "name": "iPhone 18 Pro",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 560000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 616000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 680000
+          }
+        ]
+      },
+      {
+        "id": "iphone-18-pro-max",
+        "name": "iPhone 18 Pro Max",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 624000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 688000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 752000
+          }
+        ]
+      },
+      {
+        "id": "iphone-duo",
+        "name": "iPhone Duo",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 512000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 568000
+          }
+        ]
+      },
+      {
+        "id": "iphone-17e",
+        "name": "iPhone 17e",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 312000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 352000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 392000
+          }
+        ]
+      },
+      {
+        "id": "iphone-17",
+        "name": "iPhone 17",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 376000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 416000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 460000
+          }
+        ]
+      },
+      {
+        "id": "iphone-air",
+        "name": "iPhone Air",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 432000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 480000
+          }
+        ]
+      },
+      {
+        "id": "iphone-17-pro",
+        "name": "iPhone 17 Pro",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 480000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 536000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 592000
+          }
+        ]
+      },
+      {
+        "id": "iphone-17-pro-max",
+        "name": "iPhone 17 Pro Max",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 528000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 584000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 640000
+          }
+        ]
+      },
+      {
+        "id": "iphone-16e",
+        "name": "iPhone 16e",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 256000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 288000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 320000
+          }
+        ]
+      },
+      {
+        "id": "iphone-16",
+        "name": "iPhone 16",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 320000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 356000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 392000
+          }
+        ]
+      },
+      {
+        "id": "iphone-16-plus",
+        "name": "iPhone 16 Plus",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 344000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 380000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 416000
+          }
+        ]
+      },
+      {
+        "id": "iphone-16-pro",
+        "name": "iPhone 16 Pro",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 408000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 448000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 496000
+          }
+        ]
+      },
+      {
+        "id": "iphone-16-pro-max",
+        "name": "iPhone 16 Pro Max",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 448000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 496000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 544000
+          }
+        ]
+      },
+      {
+        "id": "iphone-15",
+        "name": "iPhone 15",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 224000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 252000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 280000
+          }
+        ]
+      },
+      {
+        "id": "iphone-15-plus",
+        "name": "iPhone 15 Plus",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 248000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 276000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 304000
+          }
+        ]
+      },
+      {
+        "id": "iphone-15-pro",
+        "name": "iPhone 15 Pro",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 288000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 320000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 356000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 392000
+          }
+        ]
+      },
+      {
+        "id": "iphone-15-pro-max",
+        "name": "iPhone 15 Pro Max",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 344000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 384000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 424000
+          }
+        ]
+      },
+      {
+        "id": "iphone-14",
+        "name": "iPhone 14",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 160000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 180000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 204000
+          }
+        ]
+      },
+      {
+        "id": "iphone-14-plus",
+        "name": "iPhone 14 Plus",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 176000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 196000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 220000
+          }
+        ]
+      },
+      {
+        "id": "iphone-14-pro",
+        "name": "iPhone 14 Pro",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 208000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 232000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 260000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 288000
+          }
+        ]
+      },
+      {
+        "id": "iphone-14-pro-max",
+        "name": "iPhone 14 Pro Max",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 240000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 268000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 296000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 328000
+          }
+        ]
+      },
+      {
+        "id": "iphone-se-3",
+        "name": "iPhone SE (3-го поколения)",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 76000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 92000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 108000
+          }
+        ]
+      },
+      {
+        "id": "iphone-13",
+        "name": "iPhone 13",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 120000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 136000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 156000
+          }
+        ]
+      },
+      {
+        "id": "iphone-13-mini",
+        "name": "iPhone 13 mini",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 104000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 120000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 136000
+          }
+        ]
+      },
+      {
+        "id": "iphone-13-pro",
+        "name": "iPhone 13 Pro",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 160000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 184000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 208000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 232000
+          }
+        ]
+      },
+      {
+        "id": "iphone-13-pro-max",
+        "name": "iPhone 13 Pro Max",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 176000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 200000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 224000
+          },
+          {
+            "size": "1 ТБ",
+            "basePrice": 248000
+          }
+        ]
+      },
+      {
+        "id": "iphone-12",
+        "name": "iPhone 12",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 88000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 100000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 116000
+          }
+        ]
+      },
+      {
+        "id": "iphone-12-mini",
+        "name": "iPhone 12 mini",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 76000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 88000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 100000
+          }
+        ]
+      },
+      {
+        "id": "iphone-12-pro",
+        "name": "iPhone 12 Pro",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 124000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 140000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 160000
+          }
+        ]
+      },
+      {
+        "id": "iphone-12-pro-max",
+        "name": "iPhone 12 Pro Max",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 136000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 156000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 176000
+          }
+        ]
+      },
+      {
+        "id": "iphone-se-2",
+        "name": "iPhone SE (2-го поколения)",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 44000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 56000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 68000
+          }
+        ]
+      },
+      {
+        "id": "iphone-11",
+        "name": "iPhone 11",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 60000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 72000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 84000
+          }
+        ]
+      },
+      {
+        "id": "iphone-11-pro",
+        "name": "iPhone 11 Pro",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 72000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 88000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 104000
+          }
+        ]
+      },
+      {
+        "id": "iphone-11-pro-max",
+        "name": "iPhone 11 Pro Max",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 80000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 96000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 112000
+          }
+        ]
+      },
+      {
+        "id": "iphone-xr",
+        "name": "iPhone XR",
+        "releaseYear": 2018,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 40000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 48000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 60000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "models": [
+      {
+        "id": "a06",
+        "name": "Galaxy A06",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 33600
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 40000
+          }
+        ]
+      },
+      {
+        "id": "a07",
+        "name": "Galaxy A07",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 40000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 46400
+          }
+        ]
+      },
+      {
+        "id": "a16",
+        "name": "Galaxy A16",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 56000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 65600
+          }
+        ]
+      },
+      {
+        "id": "a17",
+        "name": "Galaxy A17",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 68000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 78400
+          }
+        ]
+      },
+      {
+        "id": "a18",
+        "name": "Galaxy A18",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 80000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 92000
+          }
+        ]
+      },
+      {
+        "id": "a26",
+        "name": "Galaxy A26",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 92000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 104000
+          }
+        ]
+      },
+      {
+        "id": "a27",
+        "name": "Galaxy A27",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 108000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 124000
+          }
+        ]
+      },
+      {
+        "id": "a36",
+        "name": "Galaxy A36",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 124000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 140000
+          }
+        ]
+      },
+      {
+        "id": "a37",
+        "name": "Galaxy A37",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 144000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 164000
+          }
+        ]
+      },
+      {
+        "id": "a56",
+        "name": "Galaxy A56",
+        "releaseYear": 2025,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 140000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 160000
+          }
+        ]
+      },
+      {
+        "id": "a57",
+        "name": "Galaxy A57",
+        "releaseYear": 2026,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 168000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 192000
+          }
+        ]
+      },
+      {
+        "id": "a05",
+        "name": "Galaxy A05",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 28000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 33600
+          }
+        ]
+      },
+      {
+        "id": "a05s",
+        "name": "Galaxy A05s",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 30400
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 36000
+          }
+        ]
+      },
+      {
+        "id": "a15",
+        "name": "Galaxy A15",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 48000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 56000
+          }
+        ]
+      },
+      {
+        "id": "a25",
+        "name": "Galaxy A25",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 64000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 73600
+          }
+        ]
+      },
+      {
+        "id": "a35",
+        "name": "Galaxy A35",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 76000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 88000
+          }
+        ]
+      },
+      {
+        "id": "a55",
+        "name": "Galaxy A55",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 112000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 128000
+          }
+        ]
+      },
+      {
+        "id": "a04",
+        "name": "Galaxy A04",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 17600
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 22400
+          }
+        ]
+      },
+      {
+        "id": "a04s",
+        "name": "Galaxy A04s",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 24000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 28800
+          }
+        ]
+      },
+      {
+        "id": "a14",
+        "name": "Galaxy A14",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 32000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 38400
+          }
+        ]
+      },
+      {
+        "id": "a24",
+        "name": "Galaxy A24",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 52000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 60000
+          }
+        ]
+      },
+      {
+        "id": "a34",
+        "name": "Galaxy A34",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 68000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 78400
+          }
+        ]
+      },
+      {
+        "id": "a54",
+        "name": "Galaxy A54",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 88000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 100000
+          }
+        ]
+      },
+      {
+        "id": "a13",
+        "name": "Galaxy A13",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 25600
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 30400
+          }
+        ]
+      },
+      {
+        "id": "a23",
+        "name": "Galaxy A23",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 32000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 38400
+          }
+        ]
+      },
+      {
+        "id": "a33",
+        "name": "Galaxy A33",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 56000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 65600
+          }
+        ]
+      },
+      {
+        "id": "a53",
+        "name": "Galaxy A53",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 68000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 78400
+          }
+        ]
+      },
+      {
+        "id": "a73",
+        "name": "Galaxy A73",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 80000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 92000
+          }
+        ]
+      },
+      {
+        "id": "a12",
+        "name": "Galaxy A12",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 20000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 24000
+          }
+        ]
+      },
+      {
+        "id": "a22",
+        "name": "Galaxy A22",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 25600
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 30400
+          }
+        ]
+      },
+      {
+        "id": "a32",
+        "name": "Galaxy A32",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 32000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 38400
+          }
+        ]
+      },
+      {
+        "id": "a52",
+        "name": "Galaxy A52",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 44000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 52000
+          }
+        ]
+      },
+      {
+        "id": "a52s",
+        "name": "Galaxy A52s",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 48000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 56000
+          }
+        ]
+      },
+      {
+        "id": "a72",
+        "name": "Galaxy A72",
+        "releaseYear": 2021,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 52000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 60000
+          }
+        ]
+      },
+      {
+        "id": "a11",
+        "name": "Galaxy A11",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 14400
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 17600
+          }
+        ]
+      },
+      {
+        "id": "a21s",
+        "name": "Galaxy A21s",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 20000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 24000
+          }
+        ]
+      },
+      {
+        "id": "a31",
+        "name": "Galaxy A31",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 22400
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 27200
+          }
+        ]
+      },
+      {
+        "id": "a41",
+        "name": "Galaxy A41",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 24000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 28800
+          }
+        ]
+      },
+      {
+        "id": "a51",
+        "name": "Galaxy A51",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 25600
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 32000
+          }
+        ]
+      },
+      {
+        "id": "a71",
+        "name": "Galaxy A71",
+        "releaseYear": 2020,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 36000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 41600
+          }
+        ]
+      },
+      {
+        "id": "a10",
+        "name": "Galaxy A10",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 12000
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 14400
+          }
+        ]
+      },
+      {
+        "id": "a20",
+        "name": "Galaxy A20",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 14400
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 17600
+          }
+        ]
+      },
+      {
+        "id": "a30",
+        "name": "Galaxy A30",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 16000
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 20000
+          }
+        ]
+      },
+      {
+        "id": "a30s",
+        "name": "Galaxy A30s",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "32 ГБ",
+            "basePrice": 17600
+          },
+          {
+            "size": "64 ГБ",
+            "basePrice": 22400
+          }
+        ]
+      },
+      {
+        "id": "a40",
+        "name": "Galaxy A40",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 20000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 24000
+          }
+        ]
+      },
+      {
+        "id": "a50",
+        "name": "Galaxy A50",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 24000
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 28800
+          }
+        ]
+      },
+      {
+        "id": "a70",
+        "name": "Galaxy A70",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 32000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 38400
+          }
+        ]
+      },
+      {
+        "id": "a80",
+        "name": "Galaxy A80",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 33600
+          }
+        ]
+      },
+      {
+        "id": "a90",
+        "name": "Galaxy A90",
+        "releaseYear": 2019,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 36000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 41600
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Xiaomi",
+    "models": [
+      {
+        "id": "mi-13",
+        "name": "Xiaomi 13",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 96000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 112000
+          }
+        ]
+      },
+      {
+        "id": "mi-14",
+        "name": "Xiaomi 14",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 160000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 184000
+          }
+        ]
+      },
+      {
+        "id": "note-13",
+        "name": "Redmi Note 13",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 56000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 65600
+          }
+        ]
+      },
+      {
+        "id": "poco-f6",
+        "name": "Poco F6",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 108000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 124000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Huawei",
+    "models": [
+      {
+        "id": "mate-50",
+        "name": "Mate 50",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 120000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 140000
+          }
+        ]
+      },
+      {
+        "id": "p60",
+        "name": "P60",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 136000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 160000
+          }
+        ]
+      },
+      {
+        "id": "nova-12",
+        "name": "Nova 12",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 88000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 104000
+          }
+        ]
+      },
+      {
+        "id": "pura-70",
+        "name": "Pura 70",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 176000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 204000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Honor",
+    "models": [
+      {
+        "id": "honor-90",
+        "name": "Honor 90",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 80000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 96000
+          }
+        ]
+      },
+      {
+        "id": "magic6",
+        "name": "Magic6",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 156000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 180000
+          }
+        ]
+      },
+      {
+        "id": "honor-200",
+        "name": "Honor 200",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 108000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 124000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Nokia",
+    "models": [
+      {
+        "id": "x30",
+        "name": "Nokia X30",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 48000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 57600
+          }
+        ]
+      },
+      {
+        "id": "g22",
+        "name": "Nokia G22",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "64 ГБ",
+            "basePrice": 22400
+          },
+          {
+            "size": "128 ГБ",
+            "basePrice": 27200
+          }
+        ]
+      },
+      {
+        "id": "g42",
+        "name": "Nokia G42",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 36000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 43200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Google",
+    "models": [
+      {
+        "id": "pixel-7",
+        "name": "Pixel 7",
+        "releaseYear": 2022,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 116000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 132000
+          }
+        ]
+      },
+      {
+        "id": "pixel-8",
+        "name": "Pixel 8",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 156000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 176000
+          }
+        ]
+      },
+      {
+        "id": "pixel-8-pro",
+        "name": "Pixel 8 Pro",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 204000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 228000
+          }
+        ]
+      },
+      {
+        "id": "pixel-9",
+        "name": "Pixel 9",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 220000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 248000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "OnePlus",
+    "models": [
+      {
+        "id": "op-11",
+        "name": "OnePlus 11",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 132000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 152000
+          }
+        ]
+      },
+      {
+        "id": "op-12",
+        "name": "OnePlus 12",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 188000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 216000
+          }
+        ]
+      },
+      {
+        "id": "nord-4",
+        "name": "Nord 4",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 116000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 132000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Oppo",
+    "models": [
+      {
+        "id": "find-x6",
+        "name": "Find X6",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 148000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 172000
+          }
+        ]
+      },
+      {
+        "id": "reno-11",
+        "name": "Reno 11",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 100000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 116000
+          }
+        ]
+      },
+      {
+        "id": "a79",
+        "name": "A79",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 44000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 52000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Realme",
+    "models": [
+      {
+        "id": "11-pro",
+        "name": "Realme 11 Pro",
+        "releaseYear": 2023,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 84000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 100000
+          }
+        ]
+      },
+      {
+        "id": "realme-12",
+        "name": "Realme 12",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "128 ГБ",
+            "basePrice": 64000
+          },
+          {
+            "size": "256 ГБ",
+            "basePrice": 76000
+          }
+        ]
+      },
+      {
+        "id": "gt6",
+        "name": "GT 6",
+        "releaseYear": 2024,
+        "memories": [
+          {
+            "size": "256 ГБ",
+            "basePrice": 140000
+          },
+          {
+            "size": "512 ГБ",
+            "basePrice": 160000
+          }
+        ]
+      }
+    ]
+  }
+]

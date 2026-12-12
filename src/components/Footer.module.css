@@ -1,0 +1,98 @@
+.footer {
+  margin-top: 28px;
+  padding: 32px 16px 24px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.inner {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 28px;
+}
+
+.brand {
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: 750;
+}
+
+.text,
+.copy {
+  color: var(--muted);
+}
+
+.text {
+  max-width: 36ch;
+  margin: 8px 0 0;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.links,
+.contacts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.links button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.links button:hover {
+  color: var(--accent);
+}
+
+.contacts li {
+  display: grid;
+  gap: 2px;
+}
+
+.contacts span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.contacts a {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contacts a:hover {
+  color: var(--accent);
+}
+
+.copy {
+  width: min(1200px, 100%);
+  margin: 28px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 800px) {
+  .inner {
+    grid-template-columns: 1.3fr 1fr 0.9fr;
+  }
+}
+
+@media (min-width: 720px) {
+  .footer {
+    padding-inline: 24px;
+  }
+}
