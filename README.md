@@ -1,6 +1,6 @@
-# TelefonGOI
+# Connectaqtau
 
-TelefonGOI is a used-phone price estimator for residents of Aktau. A customer picks a brand and model, answers questions about condition, battery, and what comes in the box, and sees a preliminary buyback range. They can then send a request from the same page.
+Connectaqtau is a used-phone price estimator for residents of Aktau. A customer picks a brand and model, answers questions about condition, battery, and what comes in the box, and sees a preliminary buyback range. They can then send a request from the same page.
 
 The site is in Kazakh and Russian. Kazakh is the default language.
 

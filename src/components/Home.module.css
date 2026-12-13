@@ -1,11 +1,83 @@
 .hero {
+  position: relative;
+  overflow: hidden;
   min-height: calc(100svh - 64px);
   display: grid;
   align-items: center;
   padding: 28px 16px 48px;
 }
 
+.phones {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.phoneApple,
+.phoneSamsung,
+.phoneHuawei {
+  position: absolute;
+  width: min(220px, 48vw);
+  height: auto;
+  filter: blur(1.6px) drop-shadow(0 18px 24px rgba(26, 46, 40, 0.2));
+  opacity: 0.42;
+}
+
+.phoneApple {
+  right: 16%;
+  top: 10%;
+  transform: rotate(-18deg);
+  filter: blur(0.4px) drop-shadow(0 18px 24px rgba(26, 46, 40, 0.2));
+}
+
+.phoneSamsung {
+  right: -3%;
+  top: 2%;
+  transform: rotate(15deg);
+  filter: blur(0.4px) drop-shadow(0 18px 24px rgba(26, 46, 40, 0.2));
+}
+
+.phoneHuawei {
+  right: 14%;
+  bottom: -6%;
+  width: min(170px, 34vw);
+  transform: rotate(5deg);
+  opacity: 0.3;
+  filter: blur(0.4px) drop-shadow(0 18px 24px rgba(26, 46, 40, 0.2));
+}
+
+@media (max-width: 799px) {
+  .phoneApple,
+  .phoneSamsung,
+  .phoneHuawei {
+    width: 150px;
+    opacity: 0.3;
+  }
+
+  .phoneApple {
+    right: auto;
+    left: -48px;
+    bottom: 6%;
+  }
+
+  .phoneSamsung {
+    right: -42px;
+    top: auto;
+    bottom: 22%;
+  }
+
+  .phoneHuawei {
+    right: auto;
+    left: 28%;
+    bottom: -36px;
+    opacity: 0.22;
+  }
+}
+
 .heroInner {
+  position: relative;
+  z-index: 1;
   width: min(1200px, 100%);
   margin: 0 auto;
   display: grid;
@@ -280,6 +352,16 @@
 }
 
 @media (min-width: 800px) {
+  .phoneApple,
+  .phoneSamsung {
+    width: 230px;
+    opacity: 0.5;
+  }
+
+  .phoneHuawei {
+    width: 200px;
+  }
+
   .heroInner {
     grid-template-columns: 1.2fr 0.8fr;
     gap: 48px;

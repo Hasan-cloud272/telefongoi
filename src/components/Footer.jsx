@@ -15,7 +15,7 @@ export default function Footer({ onNavigate, t }) {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div>
-          <p className={styles.brand}>TelefonGOI</p>
+          <p className={styles.brand}>Connectaqtau</p>
           <p className={styles.text}>{t.footerAbout}</p>
         </div>
         <div>

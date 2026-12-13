@@ -7,9 +7,14 @@ export default function Home({ example, onStart, onNavigate, t }) {
   return (
     <>
       <section className={styles.hero}>
+        <div className={styles.phones} aria-hidden="true">
+          <img className={styles.phoneApple} src="/phones/apple.png?v=2" alt="" />
+          <img className={styles.phoneSamsung} src="/phones/samsung.png?v=2" alt="" />
+          <img className={styles.phoneHuawei} src="/phones/huawei.png?v=2" alt="" />
+        </div>
         <div className={styles.heroInner}>
           <div>
-            <p className={styles.word}>TelefonGOI</p>
+            <p className={styles.word}>Connectaqtau</p>
             <h1 className={styles.title}>{t.hero.title}</h1>
             <p className={styles.lead}>{t.hero.lead}</p>
             <p className={styles.text}>{t.hero.text}</p>

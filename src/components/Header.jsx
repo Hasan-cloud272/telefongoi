@@ -14,7 +14,7 @@ export default function Header({ view, onNavigate, t, lang, onLang }) {
       <div className={styles.bar}>
         <div className={styles.identity}>
           <button type="button" className={styles.brand} onClick={() => onNavigate('home')}>
-            TelefonGOI
+            Connectaqtau
           </button>
           <img className={styles.emblem} src="/emblem.jpg" alt="" />
         </div>
